@@ -44,7 +44,7 @@ The screen is 360 pixels wide. The search bar, cards and navigation bar sit 16 p
 
 ## 1. Get set up
 
-[Download the images to use in this project](images/fashion_app_2026/home_images.zip){: .btn .btn-purple }
+[Download the images to use in this project](downloads/home_images.zip){: .btn .btn-purple download="home_images.zip" }
 
 Expand the zip file before you start.
 
