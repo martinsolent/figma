@@ -5,146 +5,300 @@ parent: layout
 nav_order: 2
 ---
 
+# Layout & Grids - Fashion App
 {: .no_toc }
 
-# Layout & Grids - Fashion App
+In this tutorial you lay out the home screen of a fashion shopping app in Figma, then try it in a phone-sized preview. You'll use frames, a two column grid, Material Design components, images and text.
 
-![banner](../images/fashion_app_2023/Whole_screen%20at%2022.09.16.png)
+The design is a simplified version of one screen from [*eCommerce Concept - 12 App Screen* by Alfonso Severo](https://dribbble.com/shots/2051093-eCommerce-Concept-12-App-Screen).
 
-#### 1. Set-up
+![The finished home screen: app bar, two banners, search bar, two cards, premium card and navigation bar](images/fashion_app_2026/finished.png){: width="360" }
 
-We will create this home screen for a fashion app using a two column layout.
+Here it is running as a prototype. The app bar stays at the top while the rest of the screen scrolls.
 
-Original designs can be found here:
-[*eCommerce Concept - 12 App Screen* - Alfonso Severo](https://dribbble.com/shots/2051093-eCommerce-Concept-12-App-Screen)
+![Animation of the finished prototype scrolling on a phone](images/fashion_app_2026/showcase.gif){: width="360" }
 
-![Home](../images/fashion_app_2023/example_2.png)
+## Contents
+{: .no_toc .text-delta }
 
-This is what the finished layer structure will look like in Figma
+1. TOC
+{:toc}
 
-![Figma Layout](imgs/figma_layout.png)
+---
 
+## What you are building
 
-Create a frame for the main screen 360 x 1000 Pixels
+The screen is 360 pixels wide. The search bar, cards and navigation bar sit 16 pixels in from each side.
 
-![main screen](imgs/360_1000_screen.png)
+| Part | Height |
+|:--|--:|
+| App bar | 120 |
+| Discover banner | 160 |
+| Ultimate Collection banner | 160 |
+| Search bar | 56 |
+| Winter and Summer cards | 250 |
+| Premium card | 180 |
+| Navigation bar | 80 |
 
-Set-up a two column grid with margins and gutters 16 pixels
+![The finished screen labelled with the height of each part](images/fashion_app_2026/sizes.png)
 
-![grid](imgs/grid_2_col.png)
+## 1. Get set up
 
-Re-name the Frame **Home**
+[Download the images to use in this project](images/fashion_app_2026/home_images.zip){: .btn .btn-purple }
 
-![Home](../images/fashion_app_2023/fashion_1.png)
+Expand the zip file before you start.
 
-**These the approximate height of the assests**
+![The five images in the expanded folder](images/fashion_app_2026/images_folder.png)
 
-![Home](../images/fashion_app_2023/size.png)
+In Figma, make a folder for the project. The one here is called **Design Work**. You can skip inviting people.
 
-#### 2. Import Component & Icon Libraries
+![Naming a new folder in Figma](images/fashion_app_2026/new_folder.png)
 
-In the right panel click on Assets the the import library icon (Blue Book icon) the find **Material Design Kit 2** and click **Add File** 
+Open the folder, choose **Create** and pick **Design file**.
 
-**Note:** this will only work if you are part of the Educatinal Team,
+![The empty folder with the Create button](images/fashion_app_2026/new_design_file.png)
 
-![Home](../images/fashion_app_2023/fashion_2.png)
+{: .note }
+If you're not on an education team, you may not see the same messages.
 
-The kit will appear in the Assest List
+## 2. Find your way around Figma
 
-![Home](../images/fashion_app_2023/fashion_3.png)
+A Figma design file has five main areas. The rest of this page uses these names, which match [Figma's own guide](https://help.figma.com/hc/en-us/articles/15297425105303-Explore-design-files).
 
-Repeat with **Material Design icon** 
+![A Figma design file with the five areas labelled A to E](images/fashion_app_2026/interface.png)
 
-![Home](../images/fashion_app_2023/icon_lib.png)
+| | Area | What it's for |
+|:--|:--|:--|
+| A | Navigation bar | Switches between your file, assets and other views |
+| B | Left sidebar | Shows what the selected tab holds, such as pages and layers, or components |
+| C | Canvas | The main workspace where you build your designs |
+| D | Right sidebar | Design and prototype settings for whatever is selected |
+| E | Toolbar | Tools for creating frames, shapes and text |
 
-#### 3. Add Header App Bar
-Click Assests from the left panel - from the material Kit 2 - App Bars - B. Extended and drag on to your frame
+{: .important }
+Figma's navigation bar is part of Figma. Later you add a navigation bar to the app, which is a different thing.
 
-![Home](../images/fashion_app_2023/top_bar.png)
+The help button in the bottom right corner has a list of keyboard shortcuts.
 
+![The keyboard shortcuts panel](images/fashion_app_2026/help_shortcuts.png)
 
-Update title to **Fashion**
-![Home](../images/fashion_app_2023/new_title.png)
+## 3. Page and frame
 
-#### 4. Add page Layout
+In the left sidebar, name the page **Fashion Apps**. Name your pages, frames and layers as you go, because untitled layers soon get confusing.
 
-Create a new Frame 160h x 360w
+![The page renamed to Fashion Apps](images/fashion_app_2026/name_page.png)
 
-![Home](../images/fashion_app_2023/top_160.png)
+Click the **Frame** tool in the toolbar, or press **F**. The right sidebar lists presets for phones, tablets and desktops. Choose **Android Medium**.
 
-Rename Frame to **Discover**
+![Frame presets in the right sidebar](images/fashion_app_2026/frame_presets.png)
 
-![Home](../images/fashion_app_2023/layer_discover.png)
+In the right sidebar, set the width to **360** and the height to **1000**. This is taller than a phone screen, so the content can scroll. Rename the frame **Home**.
 
+![The Home frame at 360 by 1000](images/fashion_app_2026/frame_size.png)
 
-With the Frame selected press on Mac `cmd+shift+k` or on PC `control+shift+k` 
+## 4. Column grid
 
-![Home](../images/fashion_app_2023/dis_1.png)
+With **Home** selected, add a **Layout guide** from the right sidebar. You get a square grid first, which suits small components. For page layout, change it to **Columns**.
 
-In the Layer make sure the image is selected not the Frame (its container)
+![Changing the layout guide from a grid to columns](images/fashion_app_2026/add_columns.png)
 
-![Home](../images/fashion_app_2023/dis_2.png)
+Set **2** columns, with a margin of **16** and a gutter of **16**.
 
-The image will neege to be resized - This can be done by dragging a corner is or adjusting it in the properties panel on the right 
+![The two column grid](images/fashion_app_2026/two_columns.png)
 
-![Home](../images/fashion_app_2023/dis_3.png)
+In the right sidebar you can also change the guide's colour, hide it, or remove it with the minus button.
 
-The Frame with work as a mask to your image
+## 5. Component library
 
-![Home](../images/fashion_app_2023/dis_4.png)
+Choose **Assets** in the navigation bar, then add the **Material 3 Design Kit** in the left sidebar. The list of libraries may look different as they are updated.
 
-![Home](../images/fashion_app_2023/dis_5.png)
+![The list of libraries in the Assets tab](images/fashion_app_2026/add_library.png)
 
-Make sure the Frames is still 160 high
-![Home](../images/fashion_app_2023/dis_6.png)
+You can now browse its components in the left sidebar.
 
-Repeat with the image below
-![Home](../images/fashion_app_2023/Ulimate.png)
+![Material 3 components listed in the left sidebar](images/fashion_app_2026/library_added.png)
 
-Now create a a search field using the margin guides and 48 high with the Frame call and call the layer Search
+Name the file at the top of the left sidebar. This one is **Fashion_2026**.
 
-![Home](../images/fashion_app_2023/search_3.png)
+![The renamed file](images/fashion_app_2026/name_file.png)
 
-Create a Frame in the left column guide 250 high - add a 6 Radius and import imafe into it and scale ane addjust
+## 6. App bar
 
-![Home](../images/fashion_app_2023/box_1.png)
+In **Assets**, open **App bars** and choose the first one.
 
-![Home](../images/fashion_app_2023/box_2.png)
+![App bars in the component list](images/fashion_app_2026/app_bars.png)
 
-Add **Drop Shadow** Effect
+In the component preview, change the configuration to **Large**. Swap the leading icon (the back arrow) for the **menu** icon.
 
-![Home](../images/fashion_app_2023/drop.png)
+![Setting the app bar configuration to Large](images/fashion_app_2026/app_bar_large.png)
 
-Name the Frame in Layers **Winter 2024**
+Set the headline to **Fashion App** and centre it.
 
-![Home](../images/fashion_app_2023/box_3.png)
+![The headline set to Fashion App](images/fashion_app_2026/app_bar_title.png)
 
-Repeat in the right column
+Drag the app bar onto the frame on the canvas until it snaps to the top, then pull in the side so it matches the frame width. It uses auto layout, so it resizes without stretching.
 
-![Home](../images/fashion_app_2023/repear_lll.png)
+![The app bar at the top of the frame](images/fashion_app_2026/app_bar_placed.png)
 
-Finally repeat with bottom image
+Check the layers in the left sidebar. **App bar** should be indented under **Home**.
 
-![Home](../images/fashion_app_2023/final.png)
+{: .warning }
+A layer that sits outside the Home frame won't show in the preview. Drag it in.
 
-Reconfigure your level and make sure frames are named as below
+![The app bar layer inside Home](images/fashion_app_2026/app_bar_layer.png)
 
-![Home](../images/fashion_app_2023/layers.png)
+Select the app bar and change its fill in the right sidebar. The purple used here is `#A361BB`.
 
-#### 5. Preview Prototype
+![Choosing a purple fill](images/fashion_app_2026/app_bar_purple.png)
 
-With the top bar selected Go to the right Properties panel select **Prototype** and change Position to **Fixed (stay in place)** this will make the top bar sticky
-![Home](../images/fashion_app_2023/Pre_1.png)
+Change the title and icons to white so they stand out.
 
-Change device to **Andriod Large**
-![Home](../images/fashion_app_2023/Pre_2.png)
+![Changing the title and icons to white](images/fashion_app_2026/app_bar_white.png)
 
-![Home](../images/fashion_app_2023/Pre_3.png)
+## 7. Discover banner
 
-Click **Play** button to preview
-![Home](../images/fashion_app_2023/run.png)
+Press **F** and, on the canvas, drag a frame right across the screen under the app bar. Set its height to **160** in the right sidebar.
 
-The final prototype in preview
-![Home](../images/fashion_app_2023/preview.png)
+![A new frame under the app bar](images/fashion_app_2026/banner_frame.png)
 
-[Download images to use in project](../images/fashion_app_2023/home_images.zip){: .btn .btn-purple .mr-2 }
+Add an image fill in the right sidebar and upload **man_2**. Leave it on **Fill** so it covers the whole frame.
+
+![The first banner image](images/fashion_app_2026/banner_image.png)
+
+Rename the frame **Discover** in the left sidebar.
+
+![The frame renamed to Discover](images/fashion_app_2026/banner_rename.png)
+
+Choose the **Text** tool from the toolbar and type **Discover our sales**.
+
+![Adding the heading](images/fashion_app_2026/heading_add.png)
+
+If the library applies one of its own text styles, detach it in the right sidebar. Set the font to **Roboto**, **SemiBold**, size **20**, and nudge the text into place.
+
+![The styled Discover heading](images/fashion_app_2026/heading_style.png)
+
+## 8. Ultimate Collection banner
+
+The second banner starts as a copy of the first. In the left sidebar, drag **App bar** above **Discover** so the layer order matches the screen. Then hold **Alt** (**Option** on a Mac) and **Shift**, and drag **Discover** straight down until it snaps underneath.
+
+![Dragging a copy of the Discover banner](images/fashion_app_2026/banner_copy.png)
+
+Swap the image for **woman_1** and rename the new frame **Ultimate**.
+
+![The second banner with its new image](images/fashion_app_2026/ultimate_image.png)
+
+Move the text near the bottom, stretch the box across and centre it. Change the words to **ULTIMATE COLLECTION**, in white, SemiBold, size **24**.
+
+![The Ultimate Collection heading](images/fashion_app_2026/ultimate_text.png)
+
+Select **Home** and hide the column guide in the right sidebar to check how it looks, then switch it back on.
+
+## 9. Search bar
+
+In **Assets**, type **search** in the left sidebar and pick the **Search bar** component.
+
+![Searching for the search bar component](images/fashion_app_2026/search_component.png)
+
+You only need the magnifying glass, so turn off the leading menu icon and clear the placeholder text.
+
+![Search bar settings](images/fashion_app_2026/search_icons.png)
+
+Drag it onto the canvas below the banners, then bring in the sides until they snap to the 16 pixel margins.
+
+![The search bar in place](images/fashion_app_2026/search_placed.png)
+
+## 10. Winter and Summer cards
+
+Each card is 250 high and one column wide. The Home frame has a grey fill from here on, so the white cards stand out.
+
+Press **F** and drag a frame across one column. Set its height to **250** in the right sidebar.
+
+![A card frame in the left column](images/fashion_app_2026/card_frame.png)
+
+In the **Appearance** section, give it a corner radius of **6**. Add a solid white fill, then add a **Drop shadow** effect.
+
+![The white card with a drop shadow](images/fashion_app_2026/card_shadow.png)
+
+Add another fill, choose **Image** and upload **woman_2**.
+
+![Choosing the card image](images/fashion_app_2026/card_image.png)
+
+If the picture looks washed out because it arrived at 20%, set it to **100%**.
+
+![A washed out image at 20 percent](images/fashion_app_2026/card_opacity.png)
+
+You need a white strip at the bottom for a label. Change **Fill** to **Fit**, click into the image, then drag it to the top and resize it to span the card.
+
+![Resizing the image to leave a strip for the label](images/fashion_app_2026/card_fit.png)
+
+Rename the frame **Winter** and, in the left sidebar, move it below the search bar. Press **T**, draw a text box in the white strip and type **Winter 2026**. Use **Roboto**, **Medium**, size **16**, and stretch the box to the edges of the card so the text sits in the centre.
+
+![The Winter 2026 label](images/fashion_app_2026/card_label.png)
+
+Hold **Alt** (**Option**) and **Shift**, and drag a copy into the other column.
+
+![Copying the card](images/fashion_app_2026/card_copy.png)
+
+Swap the image for **man_3** and change the label to **Summer 2027**. Rename the new layer **Summer**.
+
+![The Summer 2027 card](images/fashion_app_2026/card_summer.png)
+
+Hide the column guide to check your work.
+
+![Both cards finished](images/fashion_app_2026/cards_done.png)
+
+## 11. Premium card
+
+Draw a frame across the full width and set its height to **180**.
+
+![The premium card frame](images/fashion_app_2026/premium_frame.png)
+
+Add an image fill and upload **man_1**.
+
+![The premium card image](images/fashion_app_2026/premium_image.png)
+
+Change **Fill** to **Fit**, then move and scale the picture to leave a band underneath for the title.
+
+![Scaling the image](images/fashion_app_2026/premium_fit.png)
+
+Add a second fill in solid white. Keep the image above it in the fill list, or the picture looks faded.
+
+![The image fill above the white fill](images/fashion_app_2026/premium_white.png)
+
+Add the word **Premium** with the text tool, centred in the band.
+
+![The Premium label](images/fashion_app_2026/premium_label.png)
+
+## 12. Navigation bar
+
+Make the Home frame a bit taller to leave room for the last component. In **Assets**, search for **nav** and pick a navigation bar. This one has three items: **Explore**, **Saved** and **Updates**.
+
+![Choosing a navigation bar](images/fashion_app_2026/nav_pick.png)
+
+Drag it onto the bottom of the screen and bring both sides in to the 16 pixel margins.
+
+![The navigation bar in place](images/fashion_app_2026/nav_placed.png)
+
+Trim the frame so there isn't too much space underneath, and darken the background a little (`#C4BEBE`). The finished frame is about 1104 high.
+
+![The darker background behind the white cards](images/fashion_app_2026/background.png)
+
+## 13. Prototype and preview
+
+In the right sidebar, switch to the **Prototype** tab. Select the app bar and change its scroll position from **Scroll with parent** to **Fixed**.
+
+![Setting the app bar to Fixed](images/fashion_app_2026/fixed_position.png)
+
+Tidy the layer names and order in the left sidebar. It makes the file much easier to come back to.
+
+![The tidied layers](images/fashion_app_2026/tidy_layers.png)
+
+Open the preview (**Shift + Space**) and choose **Android Large** as the device.
+
+![The prototype in preview](images/fashion_app_2026/preview_open.png)
+
+Scroll the screen. The app bar stays put while everything else moves underneath it.
+
+![Scrolled preview with the app bar still at the top](images/fashion_app_2026/preview_scroll.png)
+
+Try it on a real phone and use it for a round of usability testing.
