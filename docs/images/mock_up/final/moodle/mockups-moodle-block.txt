@@ -1,0 +1,47 @@
+<div style="max-width:820px;">
+<p>A mock-up shows your design on a realistic device, which makes it a good way to present a UX/UI project. You can use one as the cover thumbnail on your Figma project file, so people can see at a glance what the project is about, or export it for presentations, portfolios and social media.</p>
+<p><a href="https://martinsolent.github.io/figma/docs/images/mock_up/cover_title.png" target="_blank" rel="noopener"><img src="https://martinsolent.github.io/figma/docs/images/mock_up/cover_title.png" alt="Finished cover: the words Fashion Application beside a hand holding a phone that shows the app home screen" style="width:100%;max-width:800px;height:auto;border:1px solid #ccc;border-radius:4px;"></a></p>
+<p>The original UI designs are from <a href="https://dribbble.com/shots/2051093-eCommerce-Concept-12-App-Screen" target="_blank" rel="noopener">eCommerce Concept, 12 App Screens, by Alfonso Severo</a>.</p>
+<p>Select any picture to open it full size.</p>
+<ul><li><a href="#mk-setup">1. Set up the mock-up plugin</a></li><li><a href="#mk-create">2. Create the mock-up</a></li><li><a href="#mk-export">3. Export the mock-up as an image</a></li><li><a href="#mk-thumb">4. Use it as your project thumbnail</a></li></ul>
+<h3 id="mk-setup">1. Set up the mock-up plugin</h3>
+<p>First, add the <strong>Mockuuups Studio</strong> plugin from the Figma Community.</p>
+<p>Right-click an empty part of the canvas and choose <strong>Plugins &gt; Manage plugins</strong>.</p>
+<p><a href="https://martinsolent.github.io/figma/docs/images/mock_up/mock_3.png" target="_blank" rel="noopener"><img src="https://martinsolent.github.io/figma/docs/images/mock_up/mock_3.png" alt="Right-click menu with Plugins open and Manage plugins highlighted" style="width:100%;max-width:491px;height:auto;border:1px solid #ccc;border-radius:4px;"></a></p>
+<p>Search for <strong>Mockuuups Studio</strong>.</p>
+<p><a href="https://martinsolent.github.io/figma/docs/images/mock_up/mock_5.png" target="_blank" rel="noopener"><img src="https://martinsolent.github.io/figma/docs/images/mock_up/mock_5.png" alt="Plugin search showing Mockuuups Studio in the results" style="width:100%;max-width:434px;height:auto;border:1px solid #ccc;border-radius:4px;"></a></p>
+<p>Then select <strong>Save</strong> at the bottom of the panel.</p>
+<p><a href="https://martinsolent.github.io/figma/docs/images/mock_up/plug_save.png" target="_blank" rel="noopener"><img src="https://martinsolent.github.io/figma/docs/images/mock_up/plug_save.png" alt="Save and Run buttons" style="width:100%;max-width:441px;height:auto;border:1px solid #ccc;border-radius:4px;"></a></p>
+<h3 id="mk-create">2. Create the mock-up</h3>
+<p>Select the frame (screen) you want to appear in the mock-up.</p>
+<p><a href="https://martinsolent.github.io/figma/docs/images/mock_up/moodle/mock_1.png" target="_blank" rel="noopener"><img src="https://martinsolent.github.io/figma/docs/images/mock_up/moodle/mock_1.png" alt="Figma canvas with the Home frame selected" style="width:100%;max-width:800px;height:auto;border:1px solid #ccc;border-radius:4px;"></a></p>
+<p>Right-click an empty part of the canvas and choose <strong>Plugins &gt; Mockuuups Studio</strong>.</p>
+<p><a href="https://martinsolent.github.io/figma/docs/images/mock_up/moodle/mock_2.png" target="_blank" rel="noopener"><img src="https://martinsolent.github.io/figma/docs/images/mock_up/moodle/mock_2.png" alt="Plugins menu with Mockuuups Studio highlighted" style="width:100%;max-width:800px;height:auto;border:1px solid #ccc;border-radius:4px;"></a></p>
+<p>Your screen is previewed on the available mock-ups.</p>
+<p><a href="https://martinsolent.github.io/figma/docs/images/mock_up/mock_6.png" target="_blank" rel="noopener"><img src="https://martinsolent.github.io/figma/docs/images/mock_up/mock_6.png" alt="Mockuuups Studio gallery showing the app screen on phones and tablets" style="width:100%;max-width:800px;height:auto;border:1px solid #ccc;border-radius:4px;"></a></p>
+<p>Select the one you want to use. You can customise it using the options at the top of the window.</p>
+<p><a href="https://martinsolent.github.io/figma/docs/images/mock_up/mock_9.png" target="_blank" rel="noopener"><img src="https://martinsolent.github.io/figma/docs/images/mock_up/mock_9.png" alt="Chosen mock-up of a hand holding a phone, with Customize and Export buttons" style="width:100%;max-width:800px;height:auto;border:1px solid #ccc;border-radius:4px;"></a></p>
+<p>Select <strong>Export &gt; Place into Document</strong>.</p>
+<p><a href="https://martinsolent.github.io/figma/docs/images/mock_up/mock_10.png" target="_blank" rel="noopener"><img src="https://martinsolent.github.io/figma/docs/images/mock_up/mock_10.png" alt="Export menu with the Export as File and Place into Document options" style="width:100%;max-width:800px;height:auto;border:1px solid #ccc;border-radius:4px;"></a></p>
+<p>The mock-up now appears on your canvas.</p>
+<p><a href="https://martinsolent.github.io/figma/docs/images/mock_up/moodle/mock_11.png" target="_blank" rel="noopener"><img src="https://martinsolent.github.io/figma/docs/images/mock_up/moodle/mock_11.png" alt="Mock-up placed on the canvas beside the original Home frame" style="width:100%;max-width:800px;height:auto;border:1px solid #ccc;border-radius:4px;"></a></p>
+<p>You may need to move it and resize it. To resize, drag a corner while holding <kbd>Shift</kbd>.</p>
+<p><a href="https://martinsolent.github.io/figma/docs/images/mock_up/moodle/mock_12.png" target="_blank" rel="noopener"><img src="https://martinsolent.github.io/figma/docs/images/mock_up/moodle/mock_12.png" alt="Mock-up selected with resize handles at its corners" style="width:100%;max-width:800px;height:auto;border:1px solid #ccc;border-radius:4px;"></a></p>
+<h3 id="mk-export">3. Export the mock-up as an image</h3>
+<p>With the mock-up selected, use the <strong>Export</strong> section of the right-hand panel to save it as a PNG or JPEG. You can then use it in reports, case studies, portfolios and presentations.</p>
+<p><a href="https://martinsolent.github.io/figma/docs/images/mock_up/mock_13.png" target="_blank" rel="noopener"><img src="https://martinsolent.github.io/figma/docs/images/mock_up/mock_13.png" alt="Export settings set to 1x PNG, with a preview of the mock-up" style="width:100%;max-width:800px;height:auto;border:1px solid #ccc;border-radius:4px;"></a></p>
+<h3 id="mk-thumb">4. Use it as your project thumbnail</h3>
+<p>You can also put the mock-up on a project cover page.</p>
+<p>Create a new page and name it <strong>Cover</strong>. Make sure it is at the top of the page list, dragging it up if necessary.</p>
+<p><a href="https://martinsolent.github.io/figma/docs/images/mock_up/moodle/cover_outline.png" target="_blank" rel="noopener"><img src="https://martinsolent.github.io/figma/docs/images/mock_up/moodle/cover_outline.png" alt="Pages list with Cover above Page 1" style="width:100%;max-width:376px;height:auto;border:1px solid #ccc;border-radius:4px;"></a></p>
+<p>Create your design inside a <strong>1920 x 960</strong> frame.</p>
+<p><a href="https://martinsolent.github.io/figma/docs/images/mock_up/moodle/mock_14.png" target="_blank" rel="noopener"><img src="https://martinsolent.github.io/figma/docs/images/mock_up/moodle/mock_14.png" alt="Cover frame containing the title Fashion Application and the phone mock-up" style="width:100%;max-width:800px;height:auto;border:1px solid #ccc;border-radius:4px;"></a></p>
+<p>When it is finished, select the frame, right-click it and choose <strong>Set as thumbnail</strong>.</p>
+<p><a href="https://martinsolent.github.io/figma/docs/images/mock_up/moodle/mock_15.png" target="_blank" rel="noopener"><img src="https://martinsolent.github.io/figma/docs/images/mock_up/moodle/mock_15.png" alt="Right-click menu with Set as thumbnail highlighted" style="width:100%;max-width:800px;height:auto;border:1px solid #ccc;border-radius:4px;"></a></p>
+<p>A thumbnail icon appears on the frame label and in the Layers panel.</p>
+<p><a href="https://martinsolent.github.io/figma/docs/images/mock_up/moodle/thumb.png" target="_blank" rel="noopener"><img src="https://martinsolent.github.io/figma/docs/images/mock_up/moodle/thumb.png" alt="Thumbnail icon next to the Cover frame name and in the Layers panel" style="width:100%;max-width:727px;height:auto;border:1px solid #ccc;border-radius:4px;"></a></p>
+<p>Now go back to your files: open the Figma menu and choose <strong>Back to files</strong>.</p>
+<p><a href="https://martinsolent.github.io/figma/docs/images/mock_up/moodle/back_to_files.png" target="_blank" rel="noopener"><img src="https://martinsolent.github.io/figma/docs/images/mock_up/moodle/back_to_files.png" alt="Figma menu with Back to files highlighted" style="width:100%;max-width:470px;height:auto;border:1px solid #ccc;border-radius:4px;"></a></p>
+<p>Your cover now shows as the thumbnail for the project file.</p>
+<p><a href="https://martinsolent.github.io/figma/docs/images/mock_up/moodle/final.png" target="_blank" rel="noopener"><img src="https://martinsolent.github.io/figma/docs/images/mock_up/moodle/final.png" alt="File browser showing the cover design as the thumbnail for Fashion_app (Copy)" style="width:100%;max-width:744px;height:auto;border:1px solid #ccc;border-radius:4px;"></a></p>
+</div>
